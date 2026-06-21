@@ -3,54 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="BookForge AI is a premium AI novel studio and reading platform for transforming ideas into publish-ready books.">
     <link rel="stylesheet" href="index.css">
-    <link rel="stylesheet" href="index.js">
-    <title>First Calc!</title>
+    <title>BookForge AI | AI Novel Studio & Reading Platform</title>
 </head>
 <body>
-    
+    <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#home" aria-label="BookForge AI home">
+            <span class="brand-mark">B</span>
+            <span><strong>BookForge</strong><small>AI</small></span>
+        </a>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#discover">Discover</a>
+            <a href="#library">Library</a>
+            <a href="#creator">AI Book Creator</a>
+            <a href="#studio">Writing Studio</a>
+            <a href="#community">Community</a>
+            <a href="#published">Published Books</a>
+            <a href="#analytics">Analytics</a>
+            <a href="#profile">Profile</a>
+            <a href="#settings">Settings</a>
+        </nav>
+        <div class="sidebar-card">
+            <p>Premium workspace</p>
+            <strong>Draft, design, publish.</strong>
+        </div>
+    </aside>
 
-   <div class="container">
-         
-      <div class="calculator">
-        <form>
-            <div class="display">
-                <input type="text" name="display">
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-copy">
+                <p class="eyebrow">AI-powered publishing suite</p>
+                <h1>Transform Ideas Into Books.</h1>
+                <p>Paste rough notes, articles, transcripts, or story fragments and shape them into elegant novels, books, and serialized literary experiences.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#creator">Start Writing</a>
+                    <a class="button secondary" href="#discover">Read Books</a>
+                </div>
+                <div class="trust-row" aria-label="Platform highlights">
+                    <span>Large document input</span>
+                    <span>AI co-author</span>
+                    <span>PDF · EPUB · DOCX</span>
+                </div>
             </div>
-            <div>
-                <input type="button" value="AC" class="operator" onclick="display.value =''">
-                <input type="button" value="DE" class="operator" onclick="display.value = display.value.toString().slice(0,-1)">
-                <input type="button" value="." class="operator" onclick="display.value +='.'">
-                <input type="button" value="/" class="operator" onclick="display.value +='/'">
-            </div>
-            <div>
-                <input type="button" value="7" onclick="display.value +='7'">
-                <input type="button" value="8" onclick="display.value +='8'">
-                <input type="button" value="9" onclick="display.value +='9'">
-                <input type="button" value="*" class="operator" onclick="display.value +='*'">
-            </div>
-            <div>
-                <input type="button" value="4" onclick="display.value +='4'">
-                <input type="button" value="5" onclick="display.value +='5'">
-                <input type="button" value="6" onclick="display.value +='6'">
-                <input type="button" value="-" class="operator" onclick="display.value +='-'">
-            </div>
-            <div>
-                <input type="button" value="1" onclick="display.value +='1'">
-                <input type="button" value="2" onclick="display.value +='2'">
-                <input type="button" value="3" onclick="display.value +='3'">
-                <input type="button" value="+" class="operator" onclick="display.value +='+'">
-            </div>
-            <div>
-                <input type="button" value="00" onclick="display.value +='00'">
-                <input type="button" value="0" onclick="display.value +='0'">
-                <input type="button" value="=" onclick="display.value = eval(display.value)" class="equal operator">
-            </div>
-        </form>
-      </div>
+            <article class="hero-book" aria-label="Featured generated book preview">
+                <div class="book-cover">
+                    <span>New Release</span>
+                    <h2>The Clockmaker's Garden</h2>
+                    <p>Generated and edited in BookForge AI</p>
+                </div>
+                <div class="reading-progress">
+                    <div><strong>Chapter 12</strong><span>68% complete · 24 min left</span></div>
+                    <progress value="68" max="100">68%</progress>
+                </div>
+            </article>
+        </section>
 
-   </div>
+        <section class="section" id="discover">
+            <div class="section-heading">
+                <p class="eyebrow">Discover</p>
+                <h2>Trending Books</h2>
+                <a href="#library">View library</a>
+            </div>
+            <div class="book-grid">
+                <article class="book-card"><div class="cover cover-one"></div><h3>Aurora Vale</h3><p>Mira Solen · Fantasy</p><span>★★★★★ 4.9</span></article>
+                <article class="book-card"><div class="cover cover-two"></div><h3>Letters in Ember</h3><p>Jon Bell · Romance</p><span>★★★★☆ 4.7</span></article>
+                <article class="book-card"><div class="cover cover-three"></div><h3>The Last Archive</h3><p>Nia Cross · Thriller</p><span>★★★★★ 4.8</span></article>
+                <article class="book-card"><div class="cover cover-four"></div><h3>Soft Machines</h3><p>Eli Park · Sci-Fi</p><span>★★★★☆ 4.6</span></article>
+            </div>
+        </section>
 
+        <section class="split-section" id="creator">
+            <div>
+                <p class="eyebrow">Flagship workflow</p>
+                <h2>AI Book Creator</h2>
+                <p>Analyze structure, characters, themes, timelines, emotional arcs, and genre signals before converting large blocks of content into polished book architecture.</p>
+                <div class="creator-steps">
+                    <button class="step-tab active" data-step="analysis">1. Analyze</button>
+                    <button class="step-tab" data-step="mode">2. Choose Mode</button>
+                    <button class="step-tab" data-step="enhance">3. Enhance</button>
+                    <button class="step-tab" data-step="output">4. Generate</button>
+                </div>
+                <div class="step-panel" id="stepPanel">
+                    <h3>Story intelligence scan</h3>
+                    <p>BookForge maps your source material into characters, scenes, themes, genre, timeline, and chapter opportunities.</p>
+                </div>
+            </div>
+            <form class="creator-card" aria-label="AI book creator demo form">
+                <label for="sourceText">Paste your long content</label>
+                <textarea id="sourceText" placeholder="Paste articles, scripts, research notes, transcripts, or rough ideas..."></textarea>
+                <div class="form-row">
+                    <select aria-label="Conversion mode">
+                        <option>Novel</option><option>Short Story</option><option>Memoir</option><option>Biography</option><option>Custom Genre</option>
+                    </select>
+                    <select aria-label="Enhancement level">
+                        <option>Medium Enhancement</option><option>No Enhancement</option><option>Light Enhancement</option><option>Heavy Enhancement</option>
+                    </select>
+                </div>
+                <button type="button" class="button primary full-width">Create Structured Book</button>
+            </form>
+        </section>
 
+        <section class="section" id="studio">
+            <div class="section-heading">
+                <p class="eyebrow">Writing Studio</p>
+                <h2>Distraction-free author workspace</h2>
+            </div>
+            <div class="studio-layout">
+                <aside class="chapter-list"><h3>Chapters</h3><p>Preface</p><p class="active-chapter">Chapter 1 · The Arrival</p><p>Chapter 2 · Moonlit Pact</p><p>Epilogue</p></aside>
+                <article class="editor-pane" contenteditable="true" aria-label="Rich text editor preview">
+                    <h2>Chapter 1 · The Arrival</h2>
+                    <p>The harbor bell rang once, then again, as if the city itself had learned to hold its breath.</p>
+                    <blockquote>AI Co-Author: Consider adding sensory detail to heighten the opening tension.</blockquote>
+                </article>
+                <aside class="notes-panel"><h3>Story Tools</h3><button>Expand Scene</button><button>Add Dialogue</button><button>Fix Plot Hole</button><button>Generate Cover</button></aside>
+            </div>
+        </section>
+
+        <section class="feature-grid" id="library">
+            <article><h3>Personal Library</h3><p>Organize drafts, saved books, published works, favorites, and archived projects into beautiful folders.</p></article>
+            <article><h3>Reader Controls</h3><p>Light, dark, and sepia modes with font, line height, margin, bookmark, highlight, and note controls.</p></article>
+            <article><h3>Publishing & Export</h3><p>Publish public, unlisted, or private books and export complete manuscripts as PDF, EPUB, DOCX, or TXT.</p></article>
+            <article><h3>Community</h3><p>Author profiles, follows, ratings, reviews, comments, reading clubs, writing challenges, and competitions.</p></article>
+        </section>
+
+        <section class="premium" id="analytics">
+            <p class="eyebrow">Premium intelligence</p>
+            <h2>From first idea to finished franchise.</h2>
+            <div class="premium-list">
+                <span>Audiobook Generator</span><span>Character Art</span><span>World Maps</span><span>Story Analytics</span><span>Version History</span><span>Collaboration</span><span>AI Translation</span><span>Voice-to-Novel</span><span>Interactive Reader</span><span>AI Ghostwriter</span>
+            </div>
+        </section>
+    </main>
+
+    <script src="index.js"></script>
 </body>
 </html>
